@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wextl": {
+      "type": "http",
+      "url": "https://wextl.com/api/mcp"
+    }
+  }
+}

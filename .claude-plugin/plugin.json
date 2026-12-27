@@ -1,0 +1,18 @@
+{
+  "author": {
+    "email": "support@wextl.com",
+    "name": "WEXTL",
+    "url": "https://wextl.com/"
+  },
+  "description": "Build, test and run WEXTL workflows from your AI app. Apps connect through a sign-in link, and nothing goes live until you say yes.",
+  "homepage": "https://wextl.com/docs/mcp",
+  "keywords": [
+    "automation",
+    "mcp",
+    "wextl",
+    "workflows"
+  ],
+  "license": "MIT",
+  "name": "wextl",
+  "version": "1.0.0"
+}
