@@ -20,24 +20,9 @@ The tools that delete or change access are marked as destructive, so Claude can 
 
 ## Install
 
-In Claude Code:
+Install WEXTL from the Claude plugin directory. The first time Claude uses a WEXTL tool, your browser opens WEXTL to sign in.
 
-```bash
-/plugin marketplace add wextlcom/wextl-claude-plugin
-/plugin install wextl@wextl
-```
-
-Then:
-
-1. Start Claude Code and type /mcp.
-2. Pick wextl and choose Authenticate. Your browser opens WEXTL.
-3. If the browser does not open, copy the address Claude Code prints and open it yourself.
-
-Without the plugin, add only the server in Claude Code:
-
-```bash
-claude mcp add --transport http wextl https://wextl.com/api/mcp
-```
+To connect only the server, without the skills, follow the setup guide: https://wextl.com/docs/mcp
 
 You sign in to WEXTL in your browser and pick the organization. You never paste a key.
 
