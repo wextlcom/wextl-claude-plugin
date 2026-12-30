@@ -5,6 +5,8 @@
     "url": "https://wextl.com/"
   },
   "description": "Build, test and run WEXTL workflows from your AI app. Apps connect through a sign-in link, and nothing goes live until you say yes.",
+  "displayName": "WEXTL",
+  "documentationUrl": "https://wextl.com/docs/mcp",
   "homepage": "https://wextl.com/docs/mcp",
   "icon": ".claude-plugin/icon.png",
   "keywords": [
@@ -16,5 +18,7 @@
   "license": "MIT",
   "name": "wextl",
   "privacyPolicyUrl": "https://wextl.com/policy",
-  "version": "1.0.2"
+  "supportUrl": "mailto:support@wextl.com",
+  "termsOfServiceUrl": "https://wextl.com/terms",
+  "version": "1.0.3"
 }

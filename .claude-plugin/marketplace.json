@@ -10,7 +10,7 @@
       "description": "Build, test and run WEXTL workflows from your AI app. Apps connect through a sign-in link, and nothing goes live until you say yes.",
       "name": "wextl",
       "source": "./",
-      "version": "1.0.2"
+      "version": "1.0.3"
     }
   ]
 }
