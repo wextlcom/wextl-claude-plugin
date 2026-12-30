@@ -18,11 +18,11 @@ Some answers are written by another AI model, not by Claude: Auto-fix (`fix_work
 
 The tools that delete or change access are marked as destructive, so Claude can ask you first. The server tells Claude to go live only after your yes. Connected apps in WEXTL shows what was done, and you can disconnect it at any time.
 
-## Install
+## Sign in
 
-Install WEXTL from the Claude plugin directory. The first time Claude uses a WEXTL tool, your browser opens WEXTL to sign in.
+The first time Claude uses a WEXTL tool, your browser opens WEXTL to sign in.
 
-To connect only the server, without the skills, follow the setup guide: https://wextl.com/docs/mcp
+To connect only the server, without the skills, read the guide: https://wextl.com/docs/mcp
 
 You sign in to WEXTL in your browser and pick the organization. You never paste a key.
 
